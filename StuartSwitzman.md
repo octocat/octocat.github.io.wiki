@@ -1,1 +1,0 @@
-https://github.com/Whitehat-StuartSwitzman/stuartswitzman.github.dev.wiki.git
